@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Let the UA theme scrollbars and form controls follow the system scheme, so
+   Tailwind's `dark:` (media strategy, the v4 default) and the native controls
+   agree. */
+:root {
+  color-scheme: light dark;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}

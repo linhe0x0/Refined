@@ -1,0 +1,42 @@
+{
+  "name": "refined",
+  "version": "1.0.0",
+  "description": "Refined — thoughtful per-site tweaks for the web. Starts with Bilibili.",
+  "homepage": "https://github.com/linhe0x0/Refined",
+  "bugs": {
+    "url": "https://github.com/linhe0x0/Refined/issues"
+  },
+  "license": "MIT",
+  "author": "Lin He <linhe0x0@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/linhe0x0/Refined.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "typecheck": "wxt prepare && tsc --noEmit",
+    "lint": "oxlint .",
+    "format": "oxfmt .",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "@wxt-dev/i18n": "0.2.7",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@wxt-dev/module-react": "^1.2.2",
+    "oxfmt": "^0.61.0",
+    "oxlint": "^1.76.0",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2",
+    "wxt": "^0.21.3"
+  },
+  "packageManager": "pnpm@11.20.0"
+}

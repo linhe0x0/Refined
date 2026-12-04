@@ -1,0 +1,27 @@
+{
+  "ext": {
+    "name": "Refined",
+    "description": "Refined — thoughtful per-site tweaks for the web. Starts with Bilibili."
+  },
+  "options": {
+    "title": "Refined 设置",
+    "subtitle": "为每个网站精心整理的体验优化",
+    "siteLabel": "网站",
+    "defaultsOn": "默认开启",
+    "defaultsOff": "默认关闭",
+    "refreshHint": "部分改动将在刷新目标页面后生效。",
+    "languageName": "中文"
+  },
+  "feature": {
+    "bilibili": {
+      "autoWidescreen": {
+        "title": "自动宽屏",
+        "description": "进入视频页时自动开启宽屏模式。"
+      },
+      "centerPlayer": {
+        "title": "播放器居中",
+        "description": "加载后将播放器滚动到视口正中，免去手动定位。"
+      }
+    }
+  }
+}

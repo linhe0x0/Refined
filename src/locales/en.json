@@ -1,0 +1,27 @@
+{
+  "ext": {
+    "name": "Refined",
+    "description": "Refined — thoughtful per-site tweaks for the web. Starts with Bilibili."
+  },
+  "options": {
+    "title": "Refined Settings",
+    "subtitle": "Thoughtful, per-site browsing tweaks",
+    "siteLabel": "Site",
+    "defaultsOn": "On by default",
+    "defaultsOff": "Off by default",
+    "refreshHint": "Some changes take effect after refreshing the target page.",
+    "languageName": "English"
+  },
+  "feature": {
+    "bilibili": {
+      "autoWidescreen": {
+        "title": "Auto widescreen",
+        "description": "Automatically enter widescreen mode when opening a video."
+      },
+      "centerPlayer": {
+        "title": "Center player",
+        "description": "Scroll the player to the center of the viewport after load."
+      }
+    }
+  }
+}
