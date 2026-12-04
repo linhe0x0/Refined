@@ -1,4 +1,3 @@
-/** A single feature row: title, description, default badge, and toggle. */
 import type { Feature } from "@/lib/types";
 import { t } from "@/lib/i18n";
 import { cx } from "@/lib/cx";
@@ -26,20 +25,14 @@ export function FeatureRow({ feature, enabled, onToggle }: FeatureRowProps) {
                 : "bg-zinc-100 text-zinc-500 dark:bg-zinc-800 dark:text-zinc-400",
             )}
           >
-            {feature.defaultEnabled
-              ? t("options.defaultsOn")
-              : t("options.defaultsOff")}
+            {feature.defaultEnabled ? t("options.defaultsOn") : t("options.defaultsOff")}
           </span>
         </div>
         <p className="mt-0.5 text-sm text-zinc-500 dark:text-zinc-400">
           {t(feature.descriptionKey)}
         </p>
       </div>
-      <Switch
-        checked={enabled}
-        onChange={() => onToggle(feature)}
-        label={t(feature.titleKey)}
-      />
+      <Switch checked={enabled} onChange={() => onToggle(feature)} label={t(feature.titleKey)} />
     </li>
   );
 }

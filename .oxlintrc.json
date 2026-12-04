@@ -1,6 +1,7 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
   "plugins": ["typescript", "react", "oxc", "unicorn", "import"],
+  "jsPlugins": ["./lint/no-comments.js"],
   "env": {
     "browser": true,
     "builtin": true
@@ -8,6 +9,8 @@
   "categories": {
     "correctness": "error"
   },
-  "rules": {},
+  "rules": {
+    "refined/no-comments": "error"
+  },
   "ignorePatterns": [".output", ".wxt", "node_modules", "public"]
 }

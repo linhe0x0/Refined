@@ -1,4 +1,3 @@
-/** A site's section: its heading plus the list of feature rows beneath it. */
 import type { Feature, SiteModule } from "@/lib/types";
 import { FeatureRow } from "./FeatureRow";
 
@@ -21,9 +20,7 @@ export function SiteGroup({ module, isEnabled, onToggle }: SiteGroupProps) {
           {siteTitle(module.id)}
         </h3>
         {host ? (
-          <span className="font-mono text-xs text-zinc-400 dark:text-zinc-500">
-            {host}
-          </span>
+          <span className="font-mono text-xs text-zinc-400 dark:text-zinc-500">{host}</span>
         ) : null}
       </header>
       <ul className="divide-y divide-zinc-100 dark:divide-zinc-800">

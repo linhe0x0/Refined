@@ -1,4 +1,3 @@
-/** Accessible on/off toggle (controlled). */
 import { cx } from "@/lib/cx";
 
 interface SwitchProps {
